@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>الخدمات</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background-image: url('');
+        background-size: cover;
+        background-position: center;
+        color: #333;
+        transition: background-color 0.5s;
+    }
+    .overlay {
+        background-color: rgba(255, 255, 255, 0.9);
+        padding: 20px;
+        min-height: 100vh;
+    }
+    header {
+        text-align: center;
+        padding: 20px;
+        background-color: rgba(0, 102, 153, 0.85);
+        color: white;
+        border-radius: 10px;
+    }
+    nav {
+        text-align: center;
+        margin: 20px 0;
+    }
+    nav a {
+        text-decoration: none;
+        color: #006699;
+        margin: 0 15px;
+        font-size: 18px;
+        font-weight: bold;
+        transition: all 0.3s;
+    }
+    nav a:hover {
+        text-decoration: underline;
+        transform: scale(1.1);
+    }
+    .content {
+        max-width: 700px;
+        margin: auto;
+        padding: 30px;
+        background-color: rgba(240, 240, 240, 0.95);
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .content h2 {
+        text-align: center;
+        color: #004466;
+        margin-bottom: 25px;
+    }
+    .service-list {
+        list-style-type: none;
+        padding: 0;
+    }
+    .service-list li {
+        margin-bottom: 15px;
+        padding: 15px;
+        background-color: white;
+        border-radius: 8px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        transition: all 0.3s;
+        cursor: pointer;
+        position: relative;
+        overflow: hidden;
+    }
+    .service-list li:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+    .service-list li::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 4px;
+        height: 0;
+        background-color: #006699;
+        transition: height 0.3s;
+    }
+    .service-list li:hover::after {
+        height: 100%;
+    }
+    .service-title {
+        font-weight: bold;
+        color: #006699;
+        margin-bottom: 5px;
+        font-size: 18px;
+    }
+    .service-desc {
+        display: none;
+        padding: 10px;
+        background-color: #f8f8f8;
+        border-radius: 5px;
+        margin-top: 10px;
+        border-right: 3px solid #006699;
+    }
+    .book-btn {
+        display: none;
+        background-color: #006699;
+        color: white;
+        border: none;
+        padding: 8px 15px;
+        border-radius: 5px;
+        margin-top: 10px;
+        cursor: pointer;
+        transition: all 0.3s;
+    }
+    .book-btn:hover {
+        background-color: #004466;
+    }
+    .active-service {
+        background-color: #f0f8ff;
+    }
+    .filter-buttons {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+    .filter-btn {
+        background-color: #e0e0e0;
+        border: none;
+        padding: 8px 15px;
+        margin: 0 5px;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: all 0.3s;
+    }
+    .filter-btn.active {
+        background-color: #006699;
+        color: white;
+    }
+</style>
+</head>
+<body>
+<div class="overlay">
+<header>
+    <h1>خدمات عيادة الدكتور وليد الكناني</h1>
+</header>
+
+<nav>
+    <a href="inde.html">الرئيسية</a>
+    <a href="about.html">عن الدكتور</a>
+    <a href="service.html">الخدمات</a>
+    <a href="contact.html">اتصل بنا</a>  
+
+
+</nav>
+
+<div class="content">
+    <h2>الخدمات الطبية</h2>
+    
+    <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">الكل</button>
+        <button class="filter-btn" data-filter="consultation">استشارات</button>
+        <button class="filter-btn" data-filter="prevention">وقاية</button>
+        <button class="filter-btn" data-filter="special">خاصة</button>
+    </div>
+    
+    <ul class="service-list">
+        <li data-category="consultation">
+            <div class="service-title">استشارات طب الأطفال لجميع الأعمار</div>
+            <div class="service-desc">
+                تشخيص وعلاج جميع أمراض الأطفال من الولادة حتى سن المراهقة، مع تقديم النصائح الطبية اللازمة.
+            </div>
+            <button class="book-btn">حجز موعد</button>
+        </li>
+        <li data-category="prevention">
+            <div class="service-title">متابعة الحمل للأطفال حديثي الولادة</div>
+            <div class="service-desc">
+                متابعة دقيقة لنمو وتطور الأطفال حديثي الولادة مع تقديم الإرشادات اللازمة للأمهات.
+            </div>
+            <button class="book-btn">حجز موعد</button>
+        </li>
+        <li data-category="consultation">
+            <div class="service-title">فحوصات دورية وتشخيص الأمراض الشائعة</div>
+            <div class="service-desc">
+                فحوصات منتظمة للكشف المبكر عن أي مشاكل صحية، مع تشخيص دقيق للأمراض الشائعة عند الأطفال.
+            </div>
+            <button class="book-btn">حجز موعد</button>
+        </li>
+        <li data-category="prevention">
+            <div class="service-title">الوقاية والتطعيمات الموصى بها</div>
+            <div class="service-desc">
+                برنامج تطعيمات كامل حسب الجداول العالمية مع تقديم النصائح الوقائية للحفاظ على صحة الطفل.
+            </div>
+            <button class="book-btn">حجز موعد</button>
+        </li>
+        <li data-category="special">
+            <div class="service-title">عيادات متخصصة لأمراض الجهاز التنفسي</div>
+            <div class="service-desc">
+                رعاية متخصصة لأمراض الربو والحساسية وأمراض الجهاز التنفسي الأخرى عند الأطفال.
+            </div>
+            <button class="book-btn">حجز موعد</button>
+        </li>
+    </ul>
+</div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // فلترة الخدمات
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const serviceItems = document.querySelectorAll('.service-list li');
+    
+    filterButtons.forEach(button => {
+        button.addEventListener('click', function() {
+            // إزالة التنشيط من جميع الأزرار
+            filterButtons.forEach(btn => btn.classList.remove('active'));
+            // تنشيط الزر الحالي
+            this.classList.add('active');
+            
+            const filter = this.dataset.filter;
+            
+            // عرض/إخفاء الخدمات حسب الفلتر
+            serviceItems.forEach(item => {
+                if (filter === 'all' || item.dataset.category === filter) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        });
+    });
+    
+    // تفاصيل الخدمة وحجز الموعد
+    serviceItems.forEach(item => {
+        const title = item.querySelector('.service-title');
+        const desc = item.querySelector('.service-desc');
+        const bookBtn = item.querySelector('.book-btn');
+        
+        title.addEventListener('click', function() {
+            // إغلاق جميع الخدمات الأخرى
+            serviceItems.forEach(otherItem => {
+                if (otherItem !== item) {
+                    otherItem.classList.remove('active-service');
+                    otherItem.querySelector('.service-desc').style.display = 'none';
+                    otherItem.querySelector('.book-btn').style.display = 'none';
+                }
+            });
+            
+            // تبديل الخدمة الحالية
+            item.classList.toggle('active-service');
+            
+            if (item.classList.contains('active-service')) {
+                desc.style.display = 'block';
+                bookBtn.style.display = 'inline-block';
+
+                } else {
+                desc.style.display = 'none';
+                bookBtn.style.display = 'none';
+            }
+        });
+        
+        // زر حجز الموعد
+        bookBtn.addEventListener('click', function(e) {
+            e.stopPropagation();
+            const serviceName = title.textContent;
+            localStorage.setItem('selectedService', serviceName);
+            window.location.href = 'contact.html?type=booking';
+        });
+    });
+    
+    // تأثيرات القوائم
+    const navLinks = document.querySelectorAll('nav a');
+    navLinks.forEach(link => {
+        link.addEventListener('mouseenter', function() {
+            this.style.color = '#003366';
+            this.style.textDecoration = 'underline';
+        });
+        link.addEventListener('mouseleave', function() {
+            this.style.color = '#006699';
+            this.style.textDecoration = 'none';
+        });
+    });
+    
+    // تغيير لون الخلفية تدريجياً
+    const colors = ['#f5f5f5', '#f0f8ff', '#fffaf0'];
+    let currentColor = 0;
+    setInterval(function() {
+        document.body.style.backgroundColor = colors[currentColor];
+        currentColor = (currentColor + 1) % colors.length;
+    }, 10000);
+});
+</script>
+</body>
+</html>

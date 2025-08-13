@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>عن الدكتور</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background-image: url('');
+        background-size: cover;
+        background-position: center;
+        color: #333;
+        transition: background-color 0.5s;
+    }
+    .overlay {
+        background-color: rgba(255, 255, 255, 0.9);
+        padding: 20px;
+        min-height: 100vh;
+    }
+    header {
+        text-align: center;
+        padding: 20px;
+        background-color: rgba(0, 102, 153, 0.85);
+        color: white;
+        border-radius: 10px;
+        transition: all 0.3s;
+    }
+    nav {
+        text-align: center;
+        margin: 20px 0;
+    }
+    nav a {
+        text-decoration: none;
+        color: #006699;
+        margin: 0 15px;
+        font-size: 18px;
+        font-weight: bold;
+        transition: all 0.3s;
+        position: relative;
+    }
+    nav a:hover {
+        color: #003366;
+        transform: translateY(-3px);
+    }
+    nav a::after {
+        content: '';
+        position: absolute;
+        width: 0;
+        height: 2px;
+        bottom: -5px;
+        right: 0;
+        background-color: #006699;
+        transition: width 0.3s;
+    }
+    nav a:hover::after {
+        width: 100%;
+    }
+    .content {
+        max-width: 700px;
+        margin: auto;
+        padding: 30px;
+        background-color: rgba(240, 240, 240, 0.95);
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .content h2 {
+        text-align: center;
+        color: #004466;
+        margin-bottom: 25px;
+        position: relative;
+    }
+    .content h2::after {
+        content: '';
+        position: absolute;
+        width: 100px;
+        height: 3px;
+        bottom: -10px;
+        right: calc(50% - 50px);
+        background-color: #006699;
+    }
+    .content p {
+        font-size: 16px;
+        line-height: 1.7;
+        color: #333;
+        text-align: justify;
+    }
+    .achievements {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        margin: 30px 0;
+    }
+    .achievement-card {
+        width: 150px;
+        padding: 20px;
+        margin: 10px;
+        background-color: white;
+        border-radius: 8px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        text-align: center;
+        transition: all 0.3s;
+        cursor: pointer;
+    }
+    .achievement-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+    .achievement-card h3 {
+        color: #006699;
+        margin: 10px 0;
+    }
+    .timeline {
+        position: relative;
+        margin: 40px 0;
+    }
+    .timeline::before {
+        content: '';
+        position: absolute;
+        width: 2px;
+        height: 100%;
+        right: 50%;
+        background-color: #006699;
+    }
+    .timeline-item {
+        padding: 10px 40px;
+        position: relative;
+        margin-bottom: 30px;
+    }
+    .timeline-content {
+        padding: 20px;
+        background-color: white;
+        border-radius: 8px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .read-more {
+        display: none;
+        padding: 10px;
+        background-color: #f0f8ff;
+        border-radius: 5px;
+        margin-top: 10px;
+    }
+    .toggle-btn {
+        background-color: #006699;
+        color: white;
+        border: none;
+        padding: 8px 15px;
+        border-radius: 5px;
+        margin-top: 15px;
+        cursor: pointer;
+        transition: all 0.3s;
+    }
+    .toggle-btn:hover {
+        background-color: #004466;
+    }
+</style>
+</head>
+<body>
+<div class="overlay">
+<header>
+    <h1>عن الدكتور وليد الكناني</h1>
+</header>
+
+<nav>
+    <a href="inde.html">الرئيسية</a>
+    <a href="about.html">عن الدكتور</a>
+    <a href="service.html">الخدمات</a>
+    <a href="contact.html">اتصل بنا</a>
+</nav>
+<div class="content">
+    <h2>تجربة وخبرة الدكتور وليد</h2>
+    <p>الدكتور وليد الكناني حاصل على شهادة البكالوريوس في طب الأطفال وخبرة تزيد عن 15 سنة في متابعة الأطفال من الولادة وحتى المراهقة. ملتزم بتقديم رعاية صحية عالية الجودة لجميع المرضى.</p>
+    
+    <div class="achievements">
+        <div class="achievement-card" data-count="15">
+            <i class="fas fa-user-md" style="font-size: 30px; color: #006699;"></i>
+            <h3>سنوات خبرة</h3>
+            <p class="count">0</p>
+        </div>
+        <div class="achievement-card" data-count="5000">
+            <i class="fas fa-user" style="font-size: 30px; color: #006699;"></i>
+            <h3>مريض</h3>
+            <p class="count">0</p>
+        </div>
+        <div class="achievement-card" data-count="12">
+            <i class="fas fa-award" style="font-size: 30px; color: #006699;"></i>
+            <h3>جوائز</h3>
+            <p class="count">0</p>
+        </div>
+    </div>
+    
+    <h2>المسار المهني</h2>
+    <div class="timeline">
+        <div class="timeline-item">
+            <div class="timeline-content">
+                <h3>2005 - 2009</h3>
+                <p>دراسة الطب البشري في جامعة بغداد</p>
+                <div class="read-more">تخرج بامتياز مع مرتبة الشرف</div>
+                <button class="toggle-btn">المزيد</button>
+            </div>
+        </div>
+        <div class="timeline-item">
+            <div class="timeline-content">
+                <h3>2010 - 2014</h3>
+                <p>تخصص في طب الأطفال في مستشفى الأطفال التعليمي</p>
+                <div class="read-more">حصل على شهادة الاختصاص مع تقدير ممتاز</div>
+                <button class="toggle-btn">المزيد</button>
+            </div>
+        </div>
+        <div class="timeline-item">
+            <div class="timeline-content">
+                <h3>2015 - الآن</h3>
+                <p>طبيب أطفال في عيادته الخاصة</p>
+                <div class="read-more">متخصص في أمراض الجهاز التنفسي والحساسية عند الأطفال</div>
+                <button class="toggle-btn">المزيد</button>
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // تأثيرات القوائم
+    const navLinks = document.querySelectorAll('nav a');
+    navLinks.forEach(link => {
+        link.addEventListener('mouseenter', function() {
+            this.style.color = '#003366';
+        });
+        link.addEventListener('mouseleave', function() {
+            this.style.color = '#006699';
+        });
+    });
+    
+    // عدادات الإنجازات
+    const counters = document.querySelectorAll('.count');
+    const speed = 200;
+    
+    counters.forEach(counter => {
+        const target = +counter.parentElement.getAttribute('data-count');
+        const count = +counter.innerText;
+        const increment = target / speed;
+        
+        if(count < target) {
+            const updateCount = () => {
+                const newCount = Math.ceil(count + increment);
+                if(newCount < target) {
+                    counter.innerText = newCount;
+                    setTimeout(updateCount, 1);
+                } else {
+                    counter.innerText = target;
+                }
+            };
+            updateCount();
+        }
+    });
+    
+    // خط الزمن التفاعلي
+    const toggleButtons = document.querySelectorAll('.toggle-btn');
+    toggleButtons.forEach(button => {
+        button.addEventListener('click', function() {
+            const moreText = this.previousElementSibling;
+            if(moreText.style.display === 'block') {
+                moreText.style.display = 'none';
+                this.textContent = 'المزيد';
+            } else {
+                moreText.style.display = 'block';
+                this.textContent = 'إخفاء';
+                }
+        });
+    });
+    
+    // تغيير لون الخلفية تدريجياً
+    const colors = ['#f5f5f5', '#f0f8ff', '#fffaf0'];
+    let currentColor = 0;
+    setInterval(function() {
+        document.body.style.backgroundColor = colors[currentColor];
+        currentColor = (currentColor + 1) % colors.length;
+    }, 10000);
+    
+    // تأثير عند التمرير
+    window.addEventListener('scroll', function() {
+        const header = document.querySelector('header');
+        if(window.scrollY > 50) {
+            header.style.boxShadow = '0 4px 10px rgba(0,0,0,0.2)';
+            header.style.padding = '15px 20px';
+        } else {
+            header.style.boxShadow = 'none';
+            header.style.padding = '20px';
+        }
+    });
+});
+</script>
+</body>
+</html>
